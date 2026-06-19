@@ -9,8 +9,12 @@ namespace nth_prime {
         {
             throw std::domain_error("n must be greater than 0");
         }
-        int count = 1;
-        int num = 2;
+        int count = 2;
+        int num = 3;
+        if (n<3)
+        {
+            return n+1;
+        }
         while (count < n)
         {
             if (num % 2 != 0 && num % 3 != 0)
@@ -31,7 +35,7 @@ namespace nth_prime {
             }
             num++;
         }
-        return num;
+        return num-1;
     }
 
 }  // namespace nth_prime

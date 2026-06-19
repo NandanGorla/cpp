@@ -51,7 +51,7 @@ endif()
 
 # Configure to run all the tests?
 if(${EXERCISM_RUN_ALL_TESTS})
-    target_compile_definitions(${exercise} PRIVATE EXERCISM_RUN_ALL_TESTS)
+    add_definitions(-DEXERCISM_RUN_ALL_TESTS)
 endif()
 
 # Tell MSVC not to warn us about unchecked iterators in debug builds
